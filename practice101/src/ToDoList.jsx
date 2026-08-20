@@ -1,8 +1,15 @@
-import { useState } from "react"
+import { useState, useEffect } from "react"
 function ToDoList(){
 
-const[tasks, setTasks] = useState([])
+const[tasks, setTasks] = useState(()=>{
+    const saved = localStorage.getItem("tasks");
+    return saved ? JSON.parse(saved):[]
+})
 const[newTask, setNewTask]=useState("")
+
+useEffect(()=>{
+    localStorage.setItem("tasks", JSON.stringify(tasks))
+}, [tasks])
 
 function addTask(){
 if(newTask.trim() !== ""){
