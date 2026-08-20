@@ -42,7 +42,7 @@ setNewTask(event.target.value)
 
 return(
     <div className="toDoList">
-        <h1>To-Do List</h1>
+        <h1>Mr Barry == List</h1>
         <div>
             <input type="text" placeholder="Enter task here..."  value={newTask} onChange={handleTaskChange} />
             <button className="addButton" onClick={addTask}>Add</button>
