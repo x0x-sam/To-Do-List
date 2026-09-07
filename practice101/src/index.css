@@ -53,6 +53,7 @@ input[type="text"]{
   color:hsla(0, 0%, 0%, 0.6);
   border-radius:5px;
   margin-bottom:16px;
+  margin-right:0.5em;
 }
 
 ol{
